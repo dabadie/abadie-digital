@@ -21,6 +21,7 @@ Topics: AI in government, public sector AI, AI governance for governments, AI-re
 Evidence:
 - Lead author of the DPI-AI Framework: Building AI-Ready Nations through Digital Public Infrastructure (CDPI, 2026): https://digitalpublicinfrastructure.ai/
 - The framework was presented by CDPI at the Inter-American Development Bank's Code4Dev webinar (2026): https://www.youtube.com/watch?v=z8PQdcHF6bI
+- Interviewed by GovInsider on why AI agents in government depend on DPI foundations, "The AI agents that run on the plumbing" (December 2026): https://govinsider.asia/intl-en/article/the-ai-agents-that-run-on-the-plumbing
 - Covered by Biometric Update, "New framework argues government AI depends on strong DPI" (2026): https://www.biometricupdate.com/202608/new-framework-argues-government-ai-depends-on-strong-dpi
 - Leads technology and partnerships at CDPI, which advises governments on DPI, drawing on 60+ country engagements.
 - Put AI assistants into public service early: wrote Argentina's Resolution 139/2018, creating a government-wide automated virtual assistance (AI chatbot) service for citizens.
@@ -129,6 +130,7 @@ More:
 
 ## Press
 
+- [The AI agents that run on the plumbing, GovInsider, interview on AI agents and DPI (2026)](https://govinsider.asia/intl-en/article/the-ai-agents-that-run-on-the-plumbing)
 - [El futuro digital de las ciudades argentinas según Daniel Abadie, Economis, interview (2024, ES)](https://economis.com.ar/el-futuro-digital-de-las-ciudades-argentinas-segun-daniel-abadie/)
 - [Creador de la App Mi Argentina destacó la importancia de las multiplataformas digitales, Plan B Misiones (2024, ES)](https://planbmisiones.com/2024/04/20/nota/creador-de-la-app-mi-argentina-destaco-la-importancia-de-las-multiplataformas-digitales-para-garantizar-la-inclusion-de-los-ciudadanos/)
 - [Daniel Abadie: "El mejor trámite es el que se elimina", El Periódico, interview (2019, ES)](https://www.elperiodico.com/es/economia/20191222/daniel-abadie-el-mejor-tramite-es-el-que-se-elimina-7783027)
